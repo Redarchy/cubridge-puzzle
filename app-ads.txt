@@ -1,0 +1,6 @@
+# Cubridge (com.bbyk.cubridge)
+# Replace the commented line with the snippet from AdMob: Apps > app-ads.txt.
+# Do not publish the example publisher ID below.
+# AdMob reads this file from the root of the developer-website domain
+# (https://redarchy.github.io/app-ads.txt), not from /cubridge-puzzle/app-ads.txt.
+google.com, pub-4726399909090458, DIRECT, f08c47fec0942fa0

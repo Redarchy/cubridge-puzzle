@@ -253,6 +253,7 @@ section {
 .legal h2 {
   margin-top: 28px;
   font-size: 1.3rem;
+  scroll-margin-top: 88px;
 }
 
 .legal h3 {
